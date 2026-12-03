@@ -3,7 +3,7 @@
 Binary classification of whether a US adult is in the top 10% of annual healthcare spending, using
 demographic, socioeconomic, insurance and health-status information.
 
-**Live app:** _add the Streamlit Community Cloud link here after deployment_
+**Live app:** https://meps-high-cost-18213.streamlit.app/
 
 ## Data
 
